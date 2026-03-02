@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:layout_marginVertical="20dp"
+            android:text="Proqramlaşdırma dilləri"
+            android:textColor="#1A1A1A"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:alignmentMode="alignMargins">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardKotlin" style="@style/LanguageCardStyle">
+                <LinearLayout style="@style/CardInnerStyle">
+                    <ImageView android:src="@drawable/kotlin" style="@style/IconStyle"/>
+                    <TextView android:text="Kotlin" style="@style/TextStyle"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardFlutter" style="@style/LanguageCardStyle">
+                <LinearLayout style="@style/CardInnerStyle">
+                    <ImageView android:src="@drawable/fluter" style="@style/IconStyle"/>
+                    <TextView android:text="Flutter" style="@style/TextStyle"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardPython" style="@style/LanguageCardStyle">
+                <LinearLayout style="@style/CardInnerStyle">
+                    <ImageView android:src="@drawable/pythun" style="@style/IconStyle"/>
+                    <TextView android:text="Python" style="@style/TextStyle"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardJS" style="@style/LanguageCardStyle">
+                <LinearLayout style="@style/CardInnerStyle">
+                    <ImageView android:src="@drawable/javascript" style="@style/IconStyle"/>
+                    <TextView android:text="JS" style="@style/TextStyle"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardJava" style="@style/LanguageCardStyle">
+                <LinearLayout style="@style/CardInnerStyle">
+                    <ImageView android:src="@drawable/java" style="@style/IconStyle"/>
+                    <TextView android:text="Java" style="@style/TextStyle"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardC" style="@style/LanguageCardStyle">
+                <LinearLayout style="@style/CardInnerStyle">
+                    <ImageView android:src="@drawable/c" style="@style/IconStyle"/>
+                    <TextView android:text="C++" style="@style/TextStyle"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>
